@@ -1,0 +1,23 @@
+# Dependencias para Detector de Billetes Mexicanos con YOLOv8
+
+# YOLOv8 y dependencias principales
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Procesamiento de imágenes y visión por computadora
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Utilidades
+numpy>=1.24.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# Para etiquetado local (opcional)
+labelImg>=1.8.6
+
+# Jupyter para análisis (opcional)
+jupyter>=1.0.0
+notebook>=7.0.0
+

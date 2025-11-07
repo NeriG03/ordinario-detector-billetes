@@ -1,0 +1,19 @@
+# Configuración del Dataset para YOLOv8
+# Detector de Billetes Mexicanos
+
+# Rutas del dataset
+path: /home/neri/work/universidad/semestre_7/Mineria de Datos/ordinario-detector-billetes/dataset
+train: images/train
+val: images/val
+test: images/test
+
+# Clases (denominaciones de billetes mexicanos)
+# IMPORTANTE: Este orden debe coincidir con Roboflow
+names:
+  0: billetes-100
+  1: billetes-20
+  2: billetes-200
+  3: billetes-50
+
+# Número de clases
+nc: 4
